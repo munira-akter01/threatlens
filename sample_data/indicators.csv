@@ -1,0 +1,8 @@
+indicator,source,tags,note
+192.0.2.10,firewall-alert-export,recon;rfc5737,Appears in sample firewall log
+203.0.113.77,proxy-alert-export,rfc5737,Documentation IP sample
+login[.]example[.]com,phishing-ticket-01,training,Overlaps with TXT feed for correlation
+hxxps://login[.]example[.]com/verify/account,email-gateway-sim,training,Defanged URL sample
+https://login.example.com/reset,email-gateway-sim,training,Shares hostname with verify URL
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,edr-lab-export,hash;empty,Empty string SHA256 test value
+2001:0db8:0000:0000:0000:0000:0000:0001,netflow-sample,ipv6,Should normalize to 2001:db8::1

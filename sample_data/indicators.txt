@@ -1,0 +1,29 @@
+# ThreatLens sample indicators (RFC documentation IPs, RFC 2606 domains, synthetic hashes)
+# Safe for training, documentation, and automated testing.
+
+192.0.2.10
+198.51.100.42
+2001:db8::1
+10.0.0.5
+999.0.2.1
+
+# Domains (including defanged and punycode syntax test)
+example.com
+login[.]example[.]com
+a.b.c.sub.example.com
+xn--exmple-cua.example.org
+EXAMPLE.COM
+
+# URLs (including defanged, IP literal, non-standard port, and HTTP)
+hxxps://login[.]example[.]com/verify/account
+hxxp://192.0.2.10:8080/update/payload.ps1
+https://example.org/docs
+
+# Standard cryptographic hash syntax samples (empty string digests, not malware)
+d41d8cd98f00b204e9800998ecf8427e
+da39a3ee5e6b4b0d3255bfef95601890afd80709
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+# Invalid indicator examples
+not_an_indicator
+abcdef12345
